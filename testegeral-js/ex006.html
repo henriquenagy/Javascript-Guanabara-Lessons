@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Eventos DOM</title>
+    <style>
+      div#fundao {
+        background: rgb(62, 139, 255);
+        background: linear-gradient(
+          90deg,
+          rgba(62, 139, 255, 1) 0%,
+          rgba(4, 8, 161, 1) 100%
+        );
+        color: rgb(255, 255, 255);
+        font-weight: 700;
+        font-size: 1.4em;
+        width: 200px;
+        height: 200px;
+        text-align: center;
+        position: relative;
+        margin: auto;
+      }
+      div#fundao:hover {
+        cursor: pointer;
+      }
+
+      p#area {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        margin: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="fundao">
+      <!-- Dá para inserir dentro aqui da div #fundao os events listeners = onclick="clicar()"
+      onmouseenter="getin()"
+      onmouseout="getout()"    
+      Mas é arcaico, ai o ideal é por direto no JS pelo addeventlistener-->
+      <p id="area">Interajas...</p>
+    </div>
+
+    <script>
+      var change = document.getElementById('area')
+      var backz = document.getElementById('fundao')
+
+      backz.addEventListener('click', clicar) //Maneira mais atual ao invés de por direto dentro do ID
+      backz.addEventListener('mouseenter', getin)
+      backz.addEventListener('mouseout', getout)
+
+      function clicar() {
+        change.innerText = 'Isso aí, você clicou e o texto mudou!'
+        change.style.color = 'white'
+        backz.style.background =
+          'linear-gradient(90deg, rgba(222,62,255,1) 0%, rgba(71,0,75,1) 100%)'
+      }
+
+      function getin() {
+        backz.style.background =
+          'linear-gradient(90deg, rgba(21,218,32,1) 0%, rgba(16,241,221,1) 100%)'
+        change.innerText = 'Mouse in'
+        change.style.color = 'Black'
+      }
+
+      function getout() {
+        change.innerText = 'Mouse out'
+        change.style.color = 'white'
+        backz.style.background =
+          'linear-gradient(90deg, rgba(250,41,93,1) 0%, rgba(99,0,0,1) 100%)'
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>First steps with DOM</title>
+    <style>
+      body {
+        background: rgb(182, 182, 182);
+        font-style: normal;
+        color: white;
+        }
+        p {
+        color: green;
+        }
+    </style>
+  </head>
+  <body>
+    <h1>fala ai champolas suavemente</h1>
+    <p>Apenas testando as magics</p>
+    <p>Aprendendo a usar o <strong>DOM</strong> em JavaScript</p>
+    <span name="tests">Apenas teste de name</span><br>
+    <div id="msg">Clique aqui</div>
+    <div id="hackezaon"><p>Bora testar essas paradas mans</p></div>
+    <br />
+  </body>
+  <script>
+    var corpo = window.document.body
+    corpo.style.background = '#1e1e1e'
+    var p1 = window.document.getElementsByTagName('p')[0]
+    p1.style.color = 'red'
+    var p2 = window.document.getElementsByTagName('p')[1]
+    p2.style.color = 'lightblue'
+    var d = window.document.getElementById('msg')
+    d.style.background = 'green'
+    d.style.display = 'inline-block'
+    d.innerText = 'Troquei o texto original hhehehehe'
+    window.document.write(
+      'No primeiro < p > está escrito assim: <strong>' +
+        p1.innerText +
+        '</strong><br><br>'
+    )
+    window.document.write(
+      'No segundo < p > está escrito assim: <strong>' +
+        p2.innerText +
+        '</strong> <br><br>'
+    )
+    window.document.write('No segundo < p > modelo completo é: ' + p2.innerHTML)
+
+    var f = document.getElementsByName('tests')[0]
+    f.innerText = 'Troquei denovo KKKKKKKKKKKK'
+
+    var g = document.querySelector('div#hackezaon')
+    g.style.color = 'pink'
+    g.innerText = 'To apavorando geral no JS'
+  </script>
+</html>

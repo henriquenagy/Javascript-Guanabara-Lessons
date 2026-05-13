@@ -1,0 +1,24 @@
+document.addEventListener("DOMContentLoaded", function() {
+  let modelo = document.getElementById('pa_modelo');
+  let trocar = document.getElementById('phota');
+
+  function escolha() {
+    if (modelo.value == 's10') {
+      trocar.src = 'https://consorciodigital.online/wp-content/uploads/2024/02/S10.webp';
+    } else if (modelo.value == 'onixplus') {
+      trocar.src = 'https://consorciodigital.online/wp-content/uploads/2024/02/Onix-Plus.webp';
+    } else if (modelo.value == 'onixjoy') {
+      trocar.src = 'https://consorciodigital.online/wp-content/uploads/2024/02/Onix-Joy.webp';
+    } else {
+      trocar.src = ''; // ou alguma imagem padrão se nenhum modelo for selecionado
+    }
+  }
+
+  modelo.addEventListener('change', escolha);
+});
+
+
+//Executar o script quando o DOM estiver pronto: Você pode usar o evento DOMContentLoaded para garantir que o JavaScript seja executado apenas quando o DOM estiver totalmente carregado.
+
+
+Basta inserir esse código pelo JS direto na página usando o plugin essential addons elementor, e não colocar direto na pa´gina pelo HTML com script.

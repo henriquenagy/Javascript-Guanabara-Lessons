@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Age checker</title>
+  </head>
+  <body>
+    <!-- onload="carregar() > aqui é para criar uma função no JS para funfar o code js-->
+    <header>
+      <h1 class="colores">Verificador de idade</h1>
+    </header>
+    <section>
+      <div>
+        <label for="number" class="innertext">Ano de nascimento:</label>
+        <input type="number" name="year" id="year" placeholder="Ex: 1990" />
+      </div>
+      <div id="radiao">
+        <label for="radio" class="innertext">Sexo:</label>
+        <input type="radio" name="opcao" value="macho" id="macho" checked />
+        <!-- Os dois radio precisam ter a mesma name opcao-->
+        <label for="macho">Macho</label>
+        <input type="radio" name="opcao" value="femea" id="femea" />
+        <label for="femea">Fêmea</label>
+      </div>
+      <input
+        type="button"
+        value="verificar"
+        onclick="verificar()"
+        class="verificar-button"
+      />
+
+      <p id="showus">Preencha os dados acima para ver o resultado!</p>
+      <img src="" alt="" id="phota" />
+    </section>
+    <footer>
+      <p class="colores">&copy; nagycoder</p>
+    </footer>
+    <!--call JS -->
+    <script src="script.js"></script>
+  </body>
+</html>

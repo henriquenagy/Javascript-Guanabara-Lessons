@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contas rápidas</title>
+  </head>
+  <body>
+    <script>
+      var a = window.prompt('Type the first number: ')
+      var b = a % 5
+      var c = 5 * b ** 2
+      var d = 10 - a / 2
+      var e = (6 * 2) / d
+      var f = (b % e) + 4 / e
+      document.writeln(
+        `<strong>O número que você digitou é: ${a}.</strong><br>`
+      )
+      document.writeln(`E se var b = ${a} % 5 o resultado é: ${b} <br>`)
+      document.writeln(`E se var c = 5 * ${b} ** 2 o resultado é: ${c} <br>`)
+      document.writeln(`E se var d = 10 - ${a} / 2 o resultado é: ${d} <br>`)
+      document.writeln(`E se var e = (6 * 2) / ${d} o resultado é: ${e} <br>`)
+      document.writeln(
+        `E se var f = (${b} % ${e}) + 4 / e o resultado é: ${f} <br>`
+      )
+    </script>
+  </body>
+</html>

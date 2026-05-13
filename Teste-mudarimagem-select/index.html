@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Change image</title>
+  </head>
+  <body>
+    <h1>Mudar imagem do carro pelo select</h1>
+    <section>
+      <img src="" alt="" id="phota" />
+      <div id="testus">
+        <h2>Escolha o tipo do veículo</h2>
+        <label for="pa_modelo">Modelo</label>
+        <select
+          id="pa_modelo"
+          class=""
+          name="attribute_pa_modelo"
+          data-attribute_name="attribute_pa_modelo"
+          data-show_option_none="yes"
+          onchange="escolha()"
+        >
+          <option value="">Escolha uma opção</option>
+          <option value="onixjoy" class="attached enabled">Onix Joy</option>
+          <option value="onixplus" class="attached enabled">Onix plus</option>
+          <option value="s10" class="attached enabled">S10</option>
+        </select>
+      </div>
+    </section>
+    <!--call JS -->
+    <script src="script.js"></script>
+  </body>
+</html>

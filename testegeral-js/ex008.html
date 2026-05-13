@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Carculo da velo</title>
+  </head>
+  <style>
+    h1 {
+      color: rgb(255, 0, 183);
+      font-size: 2.5em;
+    }
+  </style>
+  <body>
+    <h1>Sistema de multas Peruibe:</h1>
+    <label for="meuInput">Velocidade do Carrro da Daniele:</label>
+    <input type="number" name="lavelo" id="lavelo" placeholder="Digite aqui" />
+    <span>km/h</span>
+    <input type="button" value="CHECAR" onclick="calcular()" />
+    <div><p id="res"></p></div>
+
+    <script>
+      function calcular() {
+        var velo = document.querySelector('input#lavelo')
+        var res = document.querySelector('p#res')
+        var newvelo = Number(velo.value)
+        res.innerHTML = `A velo do seu carro é <Strong>${newvelo}km/h</strong>`
+
+        if (newvelo > 75) {
+          res.innerHTML += `<p>Ultrapassou o limite de 75km/h, <strong>MULTADO</strong>!!!`
+        } else {
+          res.innerHTML += `<p>Vc está abaixo da velo de 75km/h de limite. Parabéns Zelão passa pra frente!</p>`
+        }
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,160 @@
+/* RESET */
+@charset "UTF-8";
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+text-decoration: none;
+font-family: Arial, Helvetica, sans-serif;
+}
+html, body {
+width: 100%;
+overflow-x: hidden;
+font-size: 100%;
+}
+
+body {
+display: flex;
+flex-flow: column wrap;
+justify-content: flex-start;
+align-items: center;
+width: 100vw;
+height: 100vh;
+}
+
+header {
+display: flex;
+flex-direction: row;
+justify-content: center;
+align-items: center;
+padding: 2em 0;
+}
+
+header h1 {
+font-size: 3em;
+}
+
+section {
+display: flex;
+flex-direction: row;
+flex-wrap: wrap !important;
+justify-content: flex-start;
+align-items: flex-start;
+background-color: white;
+width: 40vw;
+max-width: 60vw;
+height: auto;
+border-radius: 0.4em;
+padding: 2em;
+gap: 1em;
+box-shadow:  11px 11px 24px #00000032, -11px -11px 24px #0000005a;
+}
+
+section div {
+width: 100%;
+}
+
+#radiao {
+display: flex;
+align-items: baseline;
+gap: 0.5em;
+}
+
+.innertext {
+font-size: 1.4em;
+}
+
+input[type="number"]  {
+border-width: 1px;
+height: 30px;
+font-size: 1em;
+border-radius: 25px;
+}
+
+input::placeholder {
+font-size: 1.2em;
+padding-left: 0.3em !important;
+}
+
+input[type="radio"] {
+vertical-align: middle; /* Alinha verticalmente com o texto */
+}
+
+/* Estilizando os textos "Macho" e "Fêmea" */
+label[for="macho"],
+label[for="femea"] {
+font-size: 1.4em;
+font-style: italic;
+vertical-align: middle;
+}
+
+.verificar-button {
+padding: 15px 40px;
+background-color: black; /* Adiciona cor de fundo ao botão (pode ser ajustado conforme desejado) */
+color: #fff; /* Adiciona cor ao texto do botão (pode ser ajustado conforme desejado) */
+border: none; /* Remove a borda padrão do botão */
+border-radius: 5px; /* Adiciona borda arredondada (pode ser ajustado conforme desejado) */
+cursor: pointer; /* Adiciona cursor ao passar o mouse sobre o botão */
+font-size: 1.3em;
+text-transform: uppercase;
+font-weight: bold;
+}
+
+p#showus {
+width: 100%;
+font-size: 1.5em;
+}
+
+
+footer {
+padding: 2em 0;
+}
+
+footer p {
+font-size: 1.2em;
+}
+
+img#phota {
+width: 100%;
+max-width: 15vw;
+height: auto;
+border-radius: 50%;
+display: block;
+margin: auto;
+}
+
+@media (max-width:767px){
+section {
+width: 70vw;
+max-width: 60vw;
+height: auto;
+border-radius: 0.4em;
+padding: 2em;
+gap: 1em;
+box-shadow:  11px 11px 24px #00000032, -11px -11px 24px #0000005a;
+text-align: center !important;
+}
+
+header h1 {
+font-size: 2em;
+}
+p#showus {
+width: 100%;
+font-size: 1.1em;
+}
+
+.verificar-button {
+width: 100%;
+font-size: 1.1em;
+padding: 10px;
+}
+
+img#phota {
+width: 100%;
+max-width: 80%;
+height: auto;
+border-radius: 50%;
+display: block;
+margin: auto;
+}
+}

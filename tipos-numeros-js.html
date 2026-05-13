@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    body {
+      background-color: antiquewhite;
+    }
+
+    h1 {
+      color: rgb(3, 87, 87);
+      font-size: 1.9em;
+    }
+  </style>
+  <body>
+    <h1>Primeiro teste de JS</h1>
+    <script>
+      var n1 = Number.parseFloat(window.prompt('Write a number:')) //Recebe valor string
+      var n2 = Number.parseFloat(window.prompt('Type another number, dumb:')) //Recebe valor string
+      window.alert('Os números digitados são: ' + n1 + ' e ' + n2)
+      var s = n1 + n2 //+ Para adição
+      window.alert('A soma dos dois números ' + n1 + ' e ' + n2 + ' é = ' + s) //+ Para concatenação
+      var n3 = Number(
+        window.prompt('Aqui o JS decide o tipo do número, manda ver ai:')
+      ) //Recebe valor string
+      window.alert(`O número digitado é: ${n3}`) //String converte
+
+      //+ serve para adição como também é concatenação
+      //Number.parseInt(n) é usado para números interios
+      // Number.parseFloat(n) é usado para números reais, com virgula
+      // O MODO ATUALIZADO é somente o Number(n) ai o próprio JS decide o tipo do número RECOMENDADO
+      // Também existe o String(n) e o conversor de número > string é n.toString()
+
+      /*'Idade é var1'  > Não faz interpolação
+      'Idade é var1' +s  > Usa concatenação
+      `Idade é var1 ${s}´ > Usa template string ENTRE CRASES E NÃO ASPA SIMPLES*/
+    </script>
+  </body>
+</html>

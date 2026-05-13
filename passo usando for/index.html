@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Super Contador</title>
+  </head>
+  <body>
+    <header><h1>Vamos Contar</h1></header>
+    <section>
+      <div id="dados">
+        <p>
+          Início:
+          <input type="number" name="inicio" id="txti" placeholder="&nbsp;" />
+        </p>
+        <p>Fim: <input type="number" name="fim" id="txtf" /></p>
+        <p>Passo: <input type="number" name="passo" id="txtp" /></p>
+      </div>
+      <input
+        type="button"
+        value="verificar"
+        onclick="verificar()"
+        class="verificar-button"
+      />
+      <div id="showus">Preencha os dados acima para ver o resultado!</div>
+    </section>
+    <footer>
+      <p class="colores">&copy; nagycoder</p>
+    </footer>
+    <!--call JS -->
+    <script src="code.js"></script>
+  </body>
+</html>
